@@ -1,7 +1,8 @@
 /**
- * Sidon Slide Engine V3
+ * Orbitjs Slide Engine V3
  * A professional, high-performance physical sliding engine.
  * Features: Touch/Swipe, Pause on Hover, Auto-generated Nav Dots, Seamless Infinite Loop.
+ *@author Myxo victor
  */
 
 const orbit = {
