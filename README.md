@@ -8,7 +8,7 @@ Define your slider container and children elements in HTML or via venjs.Initiali
 
 ## Example UsageStandard HTML
 
-<div class="slider-wrapper" style="height: 500px;">
+`<div class="slider-wrapper" style="height: 500px;">
   <div id="img1" class="card-slide">
     <img src="images/ceo.png" class="slide-image">
     <p>John C. - CEO</p>
@@ -17,7 +17,7 @@ Define your slider container and children elements in HTML or via venjs.Initiali
     <img src="images/myxo.png" class="slide-image">
     <p>Myxo Victor - Developer</p>
   </div>
-</div>
+</div>`
 
 <script>
   sidon.slides({
